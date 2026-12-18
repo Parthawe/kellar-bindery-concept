@@ -1,0 +1,14 @@
+{
+  "name": "kellar-bindery-concept",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:3d": "esbuild tools/viewer.js --bundle --minify --format=esm --legal-comments=eof --outfile=assets/viewer.js"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

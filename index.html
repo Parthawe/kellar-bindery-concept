@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scott K. Kellar · A book in need of care</title>
+  <meta name="description" content="An independent website concept for a Chicago bookbindery. Find out what to share when asking about book restoration, rebinding or conservation.">
+  <meta name="theme-color" content="#e8e4d7">
+  <meta property="og:title" content="Scott K. Kellar · A book in need of care">
+  <meta property="og:description" content="A guided first inquiry for bookbinding and conservation in Chicago.">
+  <meta property="og:image" content="https://parthawe.github.io/kellar-bindery-concept/assets/book.jpg">
+  <meta property="og:image:width" content="1080">
+  <meta property="og:image:height" content="840">
+  <meta property="og:image:alt" content="An oxblood clothbound book on a dark work surface, made for the inquiry guide.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="inquiry.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="frame top">
+    <a class="name" href="./">Scott K. Kellar <span>Bookbinding &amp; Conservation</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#inquiry">Start an inquiry</a>
+      <a href="#services">Services</a>
+      <a href="#visit">Visit</a>
+    </nav>
+  </header>
+  <main id="main" class="frame">
+    <header class="opening">
+      <h1>A book in need<br class="desktop-break"> of care.</h1>
+      <div class="deck">
+        <p>Book restoration, fine binding and paper conservation in Chicago.</p>
+        <p>Independent website concept</p>
+      </div>
+    </header>
+    <section class="worktable" id="inquiry" aria-labelledby="inquiry-title">
+      <div class="inquiry">
+        <h2 id="inquiry-title">What needs attention?</h2>
+        <div class="choices" role="group" aria-label="Book area to describe" hidden>
+          <button type="button" data-part="cover" aria-pressed="true">Cover</button>
+          <button type="button" data-part="spine" aria-pressed="false">Spine</button>
+          <button type="button" data-part="pages" aria-pressed="false">Pages</button>
+        </div>
+        <div class="guidance" aria-live="polite" aria-atomic="true">
+          <h3 id="note-title">Photograph the cover</h3>
+          <p id="note">Photograph the whole cover and the area that concerns you. Note the book’s size and what you’d like to preserve.</p>
+        </div>
+        <div class="contact">
+          <a class="primary" id="start-email" href="mailto:skkellar@sbcglobal.net?subject=Book%20conservation%20inquiry">Open email draft <span aria-hidden="true">↗</span></a>
+          <a href="tel:+17734782825">Call (773) 478-2825</a>
+        </div>
+        <p class="handoff">Add photos in your email app. The bindery can discuss next steps and an estimate.</p>
+      </div>
+      <figure class="specimen">
+        <div class="still">
+          <img src="assets/book.jpg" width="1080" height="840" alt="Illustrative clothbound book viewed from above, showing its cover, spine and lower page edge." fetchpriority="high">
+          <span id="part-marker" data-part="cover" hidden aria-hidden="true"></span>
+        </div>
+        <figcaption>Illustrative book, made for the guide</figcaption>
+        <details id="model" hidden>
+          <summary>Inspect book in 3D</summary>
+          <p class="model-status" role="status"></p>
+          <canvas hidden role="img" aria-label="Illustrative clothbound book in 3D"></canvas>
+          <div class="turn" role="group" aria-label="Turn book" hidden>
+            <button type="button" data-turn="-1">Turn left</button>
+            <button type="button" data-turn="1">Turn right</button>
+          </div>
+        </details>
+      </figure>
+    </section>
+    <section class="index" id="services" aria-labelledby="services-title">
+      <h2 id="services-title">Work at the bindery</h2>
+      <ul>
+        <li><a href="https://kellarbookbinding.com/services-book-restoration.html">Book restoration</a></li>
+        <li><a href="https://kellarbookbinding.com/services-book-rebinding.html">Book rebinding</a></li>
+        <li><a href="https://kellarbookbinding.com/services-traditional-fine-binding.html">Traditional fine bindings</a></li>
+        <li><a href="https://kellarbookbinding.com/services-design-bindings.html">Design bindings</a></li>
+        <li><a href="https://kellarbookbinding.com/services-maps-and-print.html">Maps and printed material</a></li>
+      </ul>
+    </section>
+    <section class="index visit" id="visit" aria-labelledby="visit-title">
+      <h2 id="visit-title">Visit by appointment</h2>
+      <div>
+        <address>4161 N. Milwaukee Ave.<br>Chicago, IL 60641</address>
+        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=4161+N+Milwaukee+Ave+Chicago+IL+60641">Get directions ↗</a> <a href="https://kellarbookbinding.com/contact.html">Official contact page ↗</a></p>
+      </div>
+    </section>
+  </main>
+  <footer class="frame footer">
+    <span>Independent concept by Parth Pawar</span>
+    <a href="https://kellarbookbinding.com/about.html">About Scott K. Kellar ↗</a>
+    <a href="https://kellarbookbinding.com/">Official website ↗</a>
+  </footer>
+</body>
+</html>
